@@ -1,4 +1,4 @@
-### ## Task Manager – Project Documentation
+### Task Manager – Project Documentation
 This project is a full MERN (MongoDB, Express, React, Node.js) task management application that I developed for my final assignment. The aim was to build a complete system that supports creating, updating, deleting and managing tasks, and then extend it with more advanced features such as filtering, sorting, a calendar view, a dashboard, and dark mode.
 
 Throughout the project, I followed the structure used in the module labs but expanded the app with extra functionality and styling to meet a higher standard.
